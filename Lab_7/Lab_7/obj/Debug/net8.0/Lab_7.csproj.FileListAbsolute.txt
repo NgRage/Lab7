@@ -1,0 +1,14 @@
+C:\Users\Rage\Desktop\ЯП\lab 7\Lab7\Lab_7\Lab_7\bin\Debug\net8.0\Lab_7.exe
+C:\Users\Rage\Desktop\ЯП\lab 7\Lab7\Lab_7\Lab_7\bin\Debug\net8.0\Lab_7.deps.json
+C:\Users\Rage\Desktop\ЯП\lab 7\Lab7\Lab_7\Lab_7\bin\Debug\net8.0\Lab_7.runtimeconfig.json
+C:\Users\Rage\Desktop\ЯП\lab 7\Lab7\Lab_7\Lab_7\bin\Debug\net8.0\Lab_7.dll
+C:\Users\Rage\Desktop\ЯП\lab 7\Lab7\Lab_7\Lab_7\bin\Debug\net8.0\Lab_7.pdb
+C:\Users\Rage\Desktop\ЯП\lab 7\Lab7\Lab_7\Lab_7\obj\Debug\net8.0\Lab_7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rage\Desktop\ЯП\lab 7\Lab7\Lab_7\Lab_7\obj\Debug\net8.0\Lab_7.AssemblyInfoInputs.cache
+C:\Users\Rage\Desktop\ЯП\lab 7\Lab7\Lab_7\Lab_7\obj\Debug\net8.0\Lab_7.AssemblyInfo.cs
+C:\Users\Rage\Desktop\ЯП\lab 7\Lab7\Lab_7\Lab_7\obj\Debug\net8.0\Lab_7.csproj.CoreCompileInputs.cache
+C:\Users\Rage\Desktop\ЯП\lab 7\Lab7\Lab_7\Lab_7\obj\Debug\net8.0\Lab_7.dll
+C:\Users\Rage\Desktop\ЯП\lab 7\Lab7\Lab_7\Lab_7\obj\Debug\net8.0\refint\Lab_7.dll
+C:\Users\Rage\Desktop\ЯП\lab 7\Lab7\Lab_7\Lab_7\obj\Debug\net8.0\Lab_7.pdb
+C:\Users\Rage\Desktop\ЯП\lab 7\Lab7\Lab_7\Lab_7\obj\Debug\net8.0\Lab_7.genruntimeconfig.cache
+C:\Users\Rage\Desktop\ЯП\lab 7\Lab7\Lab_7\Lab_7\obj\Debug\net8.0\ref\Lab_7.dll
